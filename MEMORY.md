@@ -1,0 +1,1 @@
+- [Commit messages](memory/feedback-commit-messages.md) — amend = full result, no impl details, no upstream refs
